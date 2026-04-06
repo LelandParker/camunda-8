@@ -40,7 +40,7 @@
     "react-final-form-arrays": "4.0.0",
     "react-router-dom": "7.7.1",
     "react-transition-group": "4.4.5",
-    "serve": "14.2.5",
+    "serve": "14.2.6",
     "styled-components": "6.1.19",
     "tiny-svg": "4.1.3"
   },
@@ -66,7 +66,7 @@
     "knip": "knip --tsConfig tsconfig.app.json"
   },
   "devDependencies": {
-    "@camunda8/sdk": "8.7.30",
+    "@camunda8/sdk": "8.8.9",
     "@eslint/js": "9.38.0",
     "@playwright/test": "1.54.0",
     "@testing-library/dom": "10.4.1",
@@ -112,7 +112,7 @@
     "sass": "1.89.2",
     "typescript": "5.8.3",
     "typescript-eslint": "8.38.0",
-    "vite": "7.2.7",
+    "vite": "7.3.2",
     "vite-plugin-svgr": "4.5.0",
     "vite-tsconfig-paths": "5.1.4",
     "vitest": "4.0.15",
